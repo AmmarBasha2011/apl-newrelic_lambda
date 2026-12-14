@@ -1,0 +1,20 @@
+{
+  "name": "newrelic_lambda",
+  "package": "newrelic-lambda",
+  "version": "1.0.0",
+  "title": "مكتبة newrelic_lambda للغة APL",
+  "description": "مكتبة newrelic_lambda للغة APL. كلمات عربية للغة APL تلف حزمة newrelic_lambda.",
+  "entry": "newrelic_lambda_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "newrelic-lambda"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "newrelic_lambda"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-newrelic_lambda"
+}
